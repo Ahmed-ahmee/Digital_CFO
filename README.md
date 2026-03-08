@@ -48,7 +48,7 @@ This system acts as a **Digital CFO Assistant**, completely automating the FP&A 
    ```
    *(This will dump the CFO Dashboard straight into the `/reporting/` folder).*
 
-## 🌐 Live Demo Deployment (Streamlit Community Cloud)
+## 🌐 Live Demo Deployment (Streamlit Community Cloud)- link: https://digitalcfo.streamlit.app/
 
 This app is natively compatible with native **Streamlit Community Cloud** 1-click deployments:
 1. Connect your GitHub account to [share.streamlit.io](https://share.streamlit.io/)
